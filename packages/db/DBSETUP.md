@@ -16,4 +16,7 @@
     
     Now import psimaClient and Export it in variable these all logic would be inside index.ts
 
+## Verify DB and Tables 
+    > pnpm prisma studio    
+
 # -------------------------------------------------------------------------
